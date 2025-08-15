@@ -1,0 +1,4 @@
+you invest GOOGLE with quantity 4  
+you invest META with quantity 7  
+you invest APPLE with quantity 9  
+your total investment is Rs 4280
